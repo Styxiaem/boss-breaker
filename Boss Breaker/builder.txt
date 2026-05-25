@@ -1,0 +1,5 @@
+platform,200,500,500,50
+platform,800,500,500,50
+add,1
+platform,400,500,800,50
+add,1
